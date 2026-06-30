@@ -1,0 +1,31 @@
+@font-face {
+  font-family: myFirstFont;
+  src: url(Roboto_Condensed-BlackItalic.ttf);
+}
+@font-face {
+  font-family: mySecondFont;
+  src: url(Roboto_Condensed-Black.ttf);
+}
+@font-face {
+    font-family: myThirdFont;
+    src: url(BodoniModa-VariableFont_opsz,wght.ttf);
+}
+@font-face {
+    font-family: myFourthFont;
+    src: url(BebasNeue-Regular.ttf);
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+th,td {
+    border: 1px solid black;
+    padding: 8px;
+    text-align: left;
+}
+table th {
+    background-color: #6fc6dc;
+}
+table td{
+    background-color: #f2f2f2;
+}
